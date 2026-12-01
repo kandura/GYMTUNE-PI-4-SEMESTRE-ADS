@@ -83,6 +83,13 @@ Nesta versão a detecção do Bluetooth/Wi-Fi é **simulada** (rota `/api/demo/i
 - `frontend/src/` — código TypeScript · `frontend/js/` — o mesmo, já compilado · `frontend/css/` — estilos
 - Se mexer no TypeScript: `cd frontend && npm install && npx tsc -p .` (ou `npx tsc -p . --watch`)
 
+## Documentação
+- [Requisitos funcionais e não funcionais](docs/engenharia/requisitos.md)
+- [Diagramas de engenharia](docs/engenharia/diagramas.md) (casos de uso, modelo do banco, arquitetura e sequência)
+- [Personas](docs/engenharia/personas.md)
+- [Matriz de responsabilidades](docs/gestao/matriz-responsabilidades.md)
+- [Mapeamento de riscos](docs/gestao/riscos.md)
+
 ## Testes
 `cd backend && python -m pytest -q` (roda rápido num SQLite temporário, não mexe no seu banco)
 (Rodando de verdade no PostgreSQL: `TEST_DATABASE_URL=postgresql://gymtune:gymtune@localhost:5432/gymtune_test python -m pytest -q` — esse banco é apagado a cada teste!)
