@@ -1,0 +1,56 @@
+/* Tokens extraídos do Figma (dark) e da especificação (light). */
+:root, [data-theme="dark"] {
+  --accent: #ff5a36;
+  --accent-soft: rgba(255, 90, 54, 0.14);
+  --bg: #0d0d0d;
+  --sidebar: #000000;
+  --sidebar-border: #1a1a1a;
+  --card: #161616;
+  --card-border: #222222;
+  --inset: #0d0d0d;
+  --text: #ffffff;
+  --text-2: #b5b5b5;
+  --muted: #8a8a8a;
+  --faint: #5a5a5a;
+  --selected: #1e1e1e;
+  --track: #2a2a2a;
+  --line: #2a2a2a;
+  --input-bg: #161616;
+  --input-border: #2a2a2a;
+  --self-bg: #2a1712;
+  --success: #5dcaa5;
+  --success-soft: rgba(93, 202, 165, 0.14);
+  --warn: #ffd36b;
+  --danger: #ff6b5a;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --brand-panel: #000000;
+  --glow: rgba(255, 90, 54, 0.32);
+  color-scheme: dark;
+}
+[data-theme="light"] {
+  --accent-soft: rgba(255, 90, 54, 0.12);
+  --bg: #ffffff;
+  --sidebar: #f7f7f7;
+  --sidebar-border: #e5e5e5;
+  --card: #f5f5f5;
+  --card-border: #e5e5e5;
+  --inset: #ffffff;
+  --text: #111111;
+  --text-2: #444444;
+  --muted: #6b6b6b;
+  --faint: #9a9a9a;
+  --selected: #fdeee9;
+  --track: #e5e5e5;
+  --line: #e5e5e5;
+  --input-bg: #ffffff;
+  --input-border: #dcdcdc;
+  --self-bg: #fdeee9;
+  --success: #2fae7b;
+  --success-soft: rgba(47, 174, 123, 0.14);
+  --warn: #b98400;
+  --danger: #d9382a;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  --brand-panel: #f7f7f7;
+  --glow: rgba(255, 90, 54, 0.2);
+  color-scheme: light;
+}
