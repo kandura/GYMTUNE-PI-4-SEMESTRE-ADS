@@ -1,40 +1,8 @@
-# Python
-.venv/
-venv/
-__pycache__/
-*.py[cod]
-*.egg-info/
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Configuracao local
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-*.pfx
-*.crt
-
-# Banco e dados locais
-.local-postgres/
-*.sqlite
-*.sqlite3
-*.db
-*.dump
-
-# Frontend
 node_modules/
-dist/
-.vite/
-coverage/
-
-# Logs e arquivos temporarios
-*.log
-*.tmp
-*.bak
-
-# Sistema operacional
-.DS_Store
-Thumbs.db
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+*.db-shm
+*.db-wal
+.env

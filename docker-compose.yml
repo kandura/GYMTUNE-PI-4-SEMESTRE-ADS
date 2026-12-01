@@ -1,0 +1,14 @@
+# Sobe um PostgreSQL pronto para o GymTune:  docker compose up -d
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: gymtune
+      POSTGRES_PASSWORD: gymtune
+      POSTGRES_DB: gymtune
+    ports:
+      - "5432:5432"
+    volumes:
+      - gymtune_pg:/var/lib/postgresql/data
+volumes:
+  gymtune_pg:
