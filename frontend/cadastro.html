@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GymTune — Criar conta</title>
+<link rel="icon" href="assets/favicon.png" type="image/png" />
+<link rel="stylesheet" href="css/base.css" /><link rel="stylesheet" href="css/pages.css" />
+<script src="js/theme-boot.js"></script>
+</head>
+<body>
+<main class="auth"><section class="brand"><a href="index.html" aria-label="GymTune"><span class="logo"><img src="assets/logo-mark.png" alt="" width="40" height="40" /><span class="wordmark">Gym<b>Tune</b></span></span></a>
+  <div><span class="eyebrow">A música só toca quando você está na academia</span>
+  <h1 class="display">Sua energia.<br/>Sua <em>trilha sonora.</em></h1><p class="lead">Crie sua conta e comece a ganhar pontos ouvindo música e indo treinar. Chame seus amigos pra competir!</p><div class="eqbars" aria-hidden="true"><i style="height:18px;animation-delay:0.00s"></i><i style="height:34px;animation-delay:0.12s"></i><i style="height:52px;animation-delay:0.24s"></i><i style="height:28px;animation-delay:0.36s"></i><i style="height:64px;animation-delay:0.48s"></i><i style="height:44px;animation-delay:0.60s"></i><i style="height:72px;animation-delay:0.72s"></i><i style="height:38px;animation-delay:0.84s"></i><i style="height:56px;animation-delay:0.96s"></i><i style="height:24px;animation-delay:1.08s"></i><i style="height:46px;animation-delay:1.20s"></i><i style="height:66px;animation-delay:1.32s"></i><i style="height:30px;animation-delay:1.44s"></i><i style="height:50px;animation-delay:1.56s"></i><i style="height:20px;animation-delay:1.68s"></i><i style="height:40px;animation-delay:1.80s"></i><i style="height:58px;animation-delay:1.92s"></i><i style="height:26px;animation-delay:2.04s"></i></div></div>
+  <div class="hint"><span class="conn-ico"><svg class="icon" viewBox="0 0 24 24"><path d="M5 10v4M9 6v12M13 9v6M17 4v16M21 11v2"/></svg></span><div><b>Seus dados estão seguros</b><small>Só usamos CPF e endereço pra confirmar sua academia (LGPD).</small></div></div></section>
+<section class="form-side"><form class="auth-form wide" id="signup" novalidate>
+<h2>Criar conta</h2><p class="sub">É rapidinho! Depois é só conectar no rádio da academia.</p>
+<div class="field"><label for="nome">Nome completo</label><div class="input"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><input id="nome" autocomplete="name" placeholder="Seu nome e sobrenome" /></div></div>
+<div class="field"><label for="email">E-mail</label><div class="input"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><input id="email" type="email" autocomplete="email" placeholder="voce@email.com" /></div></div>
+<div class="row-2"><div class="field"><label for="cpf">CPF</label><div class="input"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M15 10h3M15 14h3"/></svg><input id="cpf" inputmode="numeric" placeholder="000.000.000-00" /></div></div>
+<div class="field"><label for="senha">Senha</label><div class="input"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><input id="senha" type="password" autocomplete="new-password" placeholder="Pelo menos 8 caracteres" /><button type="button" id="eye" aria-label="Mostrar senha"></button></div></div></div>
+<div class="field"><label for="endereco">Endereço</label><div class="input"><svg class="icon" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><input id="endereco" autocomplete="street-address" placeholder="Rua, número, bairro, cidade – UF" /></div></div>
+<label class="check" style="font-size:13px"><input type="checkbox" id="lgpd" /><span>Li e aceito os <span class="accent-link">Termos de Uso</span> e a <span class="accent-link">Política de Privacidade</span>, e deixo o app usar meus dados de treino e de conexão (LGPD).</span></label>
+<p class="form-error" id="err" role="alert"></p>
+<button class="btn primary block" id="go" type="submit">Criar conta</button>
+<p class="tiny" style="font-size:14px">Já tem uma conta? <a class="accent-link" href="login.html">Entrar</a></p></form></section></main>
+<script type="module" src="js/pages/cadastro.js"></script>
+</body>
+</html>
