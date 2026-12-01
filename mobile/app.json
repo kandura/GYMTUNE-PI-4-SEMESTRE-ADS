@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "GymTune",
+    "slug": "gymtune",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "gymtune",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0D0D0D",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "br.edu.fatec.gymtune",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
+    },
+    "android": {
+      "package": "br.edu.fatec.gymtune",
+      "adaptiveIcon": {
+        "backgroundColor": "#0D0D0D",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "O GymTune usa a câmera só pra ler o QR Code da recepção (check-in)."
+        }
+      ],
+      "expo-audio"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

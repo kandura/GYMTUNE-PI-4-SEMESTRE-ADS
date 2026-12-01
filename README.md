@@ -32,6 +32,10 @@ O JavaScript já vem compilado em `frontend/js`, então **não precisa do Node**
 
 > Passo a passo manual: `cd backend`, `python -m venv .venv`, ativar o `.venv`, `python -m pip install -r requirements.txt`, `python -m uvicorn app.main:app`.
 
+## App de celular (Expo)
+Tem também o aplicativo mobile, na pasta `mobile/` (React Native + Expo, com as mesmas telas do site). Veja o passo a passo em `mobile/README.md`.
+Resumo: deixe o `iniciar.bat` rodando (ele já aceita conexões do celular), instale o Node.js, rode `npm install` e `npx expo start` dentro de `mobile/`, abra no **Expo Go** e coloque o IP do PC como endereço do servidor.
+
 ## De onde vem a música?
 Cada rádio da academia tem um **link de stream** (`stream_url` no banco). O site toca esse link numa barrinha no rodapé.
 Já vem configurado com rádios da internet **sem propaganda** (SomaFM):

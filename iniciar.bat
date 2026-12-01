@@ -23,7 +23,7 @@ echo Login de teste: marina@gymtune.app  /  senha12345
 echo Para parar o site, feche esta janela ou aperte Ctrl+C.
 echo.
 start "" cmd /c "timeout /t 4 >nul & start http://localhost:8000"
-python -m uvicorn app.main:app --port 8000
+python -m uvicorn app.main:app --host 0.0.0.0 --port 8000
 echo.
 echo O servidor parou. Leia a mensagem de erro acima.
 pause

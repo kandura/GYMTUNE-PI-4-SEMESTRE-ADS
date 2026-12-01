@@ -16,4 +16,4 @@ python -m pip install -q -r requirements.txt
 echo ""
 echo "Pronto! Abra no navegador: http://localhost:8000"
 echo "Login de teste: marina@gymtune.app / senha12345   (Ctrl+C para parar)"
-python -m uvicorn app.main:app --port 8000
+python -m uvicorn app.main:app --host 0.0.0.0 --port 8000
