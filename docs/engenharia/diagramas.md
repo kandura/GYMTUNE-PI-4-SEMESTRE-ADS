@@ -12,26 +12,39 @@ flowchart LR
     AdmAcad["👤 Administrador<br/>da academia"]
     AdmPlat["👤 Administrador<br/>da plataforma"]
 
-    subgraph GymTune
-      UC1([Cadastrar e entrar])
-      UC2([Conectar ao rádio])
-      UC3([Ouvir música])
-      UC4([Finalizar treino])
-      UC5([Check-in por QR Code])
-      UC6([Ver ranking])
-      UC7([Entrar em grupo])
-      UC8([Ver histórico e perfil])
-      UC9([Criar grupo])
-      UC10([Criar desafio e convidar])
-      UC11([Cadastrar pontos de rádio])
-      UC12([Ver relatórios de engajamento])
+    subgraph GymTune["Sistema GymTune"]
+      direction TB
+      subgraph Treino["Treino e pontos"]
+        direction TB
+        UC1([Cadastrar e entrar])
+        UC2([Conectar ao rádio])
+        UC3([Ouvir música])
+        UC4([Finalizar treino])
+        UC5([Check-in por QR Code])
+      end
+      subgraph Comunidade["Comunidade"]
+        direction TB
+        UC6([Ver ranking])
+        UC7([Entrar em grupo])
+        UC8([Ver histórico e perfil])
+      end
+      subgraph Grupos["Gestão de grupos"]
+        direction TB
+        UC9([Criar grupo])
+        UC10([Criar desafio e convidar])
+      end
+      subgraph Futuro["Próxima versão"]
+        UC11([Cadastrar pontos de rádio])
+        UC12([Ver relatórios de engajamento])
+      end
     end
 
-    Aluno --- UC1 & UC2 & UC3 & UC4 & UC5 & UC6 & UC7 & UC8
-    AdmGrupo --- UC9 & UC10
     AdmGrupo -->|é um| Aluno
-    AdmAcad -.- UC11
-    AdmPlat -.- UC12
+    Aluno --- Treino
+    Aluno --- Comunidade
+    AdmGrupo --- Grupos
+    UC11 -.- AdmAcad
+    UC12 -.- AdmPlat
 
     classDef futuro stroke-dasharray: 5 5
     class UC11,UC12 futuro
@@ -42,8 +55,9 @@ flowchart LR
 | Aluno | Cadastrar e entrar; conectar ao rádio; ouvir música; finalizar treino; check-in por QR Code; ranking; entrar em grupo; histórico e perfil |
 | Administrador do grupo | Criar grupo; criar desafio e convidar |
 | Administrador da academia | Cadastrar pontos de rádio (próxima versão) |
-| Administrador da plataforma | Ver relatórios de engajamento (RF20, próxima versão) |
+| Administrador da plataforma | Ver relatórios de engajamento (próxima versão) |
 
+Para o diagrama não virar um emaranhado de linhas, os casos de uso estão agrupados por assunto: quando um ator se liga a um grupo, ele participa de todos os casos de uso daquele grupo.
 A seta "é um" representa uma **generalização**: o administrador do grupo também é um aluno e pode fazer tudo o que o aluno faz.
 Os casos de uso com borda e ligação tracejadas são da próxima versão ([escopo da versão 1.0](requisitos.md#escopo-da-versão-10)); na 1.0, os pontos de rádio são configurados por carga inicial e script.
 
